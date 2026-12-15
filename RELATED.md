@@ -6,6 +6,8 @@ Auto-generated from `README.md`. Last update: 2026-04-28.
 
 ## Journal & Preprint Papers
 
++ https://www.cell.com/cell/fulltext/S0092-8674(26)00824-X?rss=yes 
+
 | Published | Title | Assignment | Modalities | Platform | Code |
 | --- | --- | --- | --- | --- | --- |
 | 2026-04-24 Nature Genetics | [SpaMosaic: Mosaic integration of spatial multi-omics](https://doi.org/10.1038/s41588-026-02573-3) | Multi-omics mosaic integration + spatial domain identification | ST (RNA + ATAC + protein + histone) | ST (General) | - |
