@@ -2,7 +2,7 @@
 
 Papers related to spatial omics but not focused on prediction tasks. For prediction-focused papers, see [README.md](README.md).
 
-Auto-generated from `README.md`. Last update: 2026-04-28.
+Auto-generated from `README.md`. Last update: 2026-12-14.
 
 ## Journal & Preprint Papers
 
@@ -10,8 +10,10 @@ Auto-generated from `README.md`. Last update: 2026-04-28.
 
 | Published | Title | Assignment | Modalities | Platform | Code |
 | --- | --- | --- | --- | --- | --- |
-| 2026-04-24 Nature Genetics | [SpaMosaic: Mosaic integration of spatial multi-omics](https://doi.org/10.1038/s41588-026-02573-3) | Multi-omics mosaic integration + spatial domain identification | ST (RNA + ATAC + protein + histone) | ST (General) | - |
+| 2026-12-07 arXiv | [PRESS: Pooled Regional Gene Expression for Nuclear Instance Segmentation and Subtyping in H&E Images](https://arxiv.org/abs/2612.10692v1) | Nuclear instance segmentation + cell type annotation | H&E + ST + scRNA-seq | Img(Xenium) | - |
+| 2026-12-05 bioRxiv | [spDecon: a simple, unified model for spatial omics deconvolution](https://doi.org/10.64898/2026.12.03.771269) | Spatial omics deconvolution | ST (multi-omics) + H&E | ST (General) | - |
 | 2026-04-26 arXiv | [VitaminP: cross-modal learning enables whole-cell segmentation from routine histology](https://arxiv.org/abs/2604.23799) | Whole-cell segmentation | H&E + mIF | General | - |
+| 2026-04-24 Nature Genetics | [SpaMosaic: Mosaic integration of spatial multi-omics](https://doi.org/10.1038/s41588-026-02573-3) | Multi-omics mosaic integration + spatial domain identification | ST (RNA + ATAC + protein + histone) | ST (General) | - |
 | 2026-04-17 Bioinformatics | [DualCellChat: Reconstructing cell-cell interaction network in single-cell spatial transcriptomics via directed heterogeneous graph autoencoder](https://doi.org/10.1093/bioinformatics/btag130) | Cell-cell interaction inference | ST | iST (General) | [Repo](https://github.com/JinxianHu/DualCellChat) |
 | 2026-04-15 Nature Communications | [COZI: Comparison and optimization of cellular neighbor preference methods for quantitative tissue analysis](https://doi.org/10.1038/s41467-026-71699-z) | Spatial neighbor preference analysis | ST | ST (General) | - |
 | 2026-04-10 Nature Communications | [RESCUE: recovery of unattributed expression patterns in spatial transcriptomics](https://doi.org/10.1038/s41467-026-71720-5) | Unattributed expression recovery | ST | iST (General) | - |
@@ -19,22 +21,22 @@ Auto-generated from `README.md`. Last update: 2026-04-28.
 | 2026-04-03 Bioinformatics | [DEGAS Spatial Smoothing: Identification of High-Risk Cells in Single-Cell Spatially Resolved Transcriptomics Data](https://doi.org/10.1093/bioinformatics/btag098) | High-risk cell identification | ST | iST (General) | [Repo](https://github.com/tsteelejohnson91/DEGAS) |
 | 2026-04-01 Bioinformatics | [SA2E: spatial-aware auto-encoder for cell type deconvolution of spatial transcriptomics data](https://doi.org/10.1093/bioinformatics/btag133) | Cell type deconvolution | ST + scRNA-seq | Seq(Visium) | [Repo](https://github.com/xkmaxidian/SA2E) |
 | 2026-01-27 Bioinformatics | [STransfer: A Transfer Learning-Enhanced Graph Convolutional Network for Clustering Spatial Transcriptomics Data](https://doi.org/10.1093/bioinformatics/btag049) | ST clustering | ST | ST (General) | [Repo](https://github.com/Saki-JSU/Publications/tree/main/STransfer) |
-| 2026-01-06 Briefings in Bioinformatics | [PathCLAST: pathway-augmented contrastive learning with attention for interpretable spatial transcriptomics](https://doi.org/10.1093/bib/bbag029) | Spatial domain identification | H&E + ST | ST (General) | - |
 | 2026-01-22 bioRxiv | [SUMC reveals conserved and context-specific tumor microenvironment architectures across heterogeneous spatial datasets](https://doi.org/10.21203/rs.3.rs-8197716/v1) | Cross-sample ST integration / Meta-clustering | ST | ST (General) | - |
 | 2026-01-20 Nature Genetics | [Impact and correction of segmentation errors in spatial transcriptomics](https://doi.org/10.1038/s41588-025-02497-4) | Segmentation error correction | ST | iST (multiple) | - |
 | 2026-01-16 bioRxiv | [Mitigating Bias in Spatial Transcriptomic Pipelines via Human Feedback](https://www.biorxiv.org/content/10.64898/2026.01.15.699786v1) | Differential expression bias correction | ST | iST (General) | [Repo](https://github.com/YosefLab/CSDE) |
-| 2026-01-14 bioRxiv | [3D reconstruction of spatial transcriptomics with spatial pattern enhanced graph convolutional neural network](https://www.biorxiv.org/content/10.64898/2026.01.13.699328v1) | 3D ST reconstruction | ST | ST (General) | - |
 | 2026-01-16 bioRxiv | [Mitigating Bias in Spatial Transcriptomic Pipelines via Human Feedback (CSDE)](https://doi.org/10.64898/2026.01.15.699786) | Differential expression correction | ST | iST (General) | [Repo](https://github.com/YosefLab/CSDE) |
 | 2026-01-15 Nature Methods | [Integration of imaging-based and sequencing-based spatial omics mapping on the same tissue section via DBiTplus](https://doi.org/10.1038/s41592-025-02948-0) | Multi-modal spatial omics profiling | ST + Protein imaging | DBiT-seq | - |
+| 2026-01-14 bioRxiv | [3D reconstruction of spatial transcriptomics with spatial pattern enhanced graph convolutional neural network](https://www.biorxiv.org/content/10.64898/2026.01.13.699328v1) | 3D ST reconstruction | ST | ST (General) | - |
 | 2026-01-14 bioRxiv | [3D reconstruction of spatial transcriptomics with spatial pattern enhanced graph convolutional neural network (Spa3D)](https://doi.org/10.64898/2026.01.13.699328) | 3D ST reconstruction | ST | ST (General) | - |
 | 2026-01-13 bioRxiv | [ST-LDAW: A Topic-Model and Damped Weighted Least-Squares Method for Integrative Deconvolution of Single-Cell and Spatial Transcriptomics](https://doi.org/10.21203/rs.3.rs-8566542/v1) | Cell-type deconvolution | ST + scRNA-seq | ST (General) | - |
 | 2026-01-13 bioRxiv | [Microenvironment-aware transcriptome reconstruction in spatial transcriptomics (Emerge)](https://doi.org/10.21203/rs.3.rs-8566824/v1) | Transcriptome reconstruction / Imputation | iST + scRNA-seq | iST (MERFISH/Xenium) | - |
 | 2026-01-13 Nature Computational Science | [Denoising spatial epigenomic data via deep matrix factorization](https://doi.org/10.1038/s43588-025-00941-3) | Spatial epigenomic denoising | SE | SE (General) | - |
 | 2026-01-12 bioRxiv | [SCALPEL: A pipeline for processing large-scale spatial transcriptomics data](https://doi.org/10.64898/2026.01.09.698732) | Large-scale ST processing | ST | ST (General) | - |
 | 2026-01-07 Nature Communications | [Spatially resolved integrative analysis of transcriptomic and metabolomic changes in tissue injury studies](https://doi.org/10.1038/s41467-025-68003-w) | Multi-omics integration | ST + MSI + H&E | Visium + MALDI/DESI | - |
+| 2026-01-06 Briefings in Bioinformatics | [PathCLAST: pathway-augmented contrastive learning with attention for interpretable spatial transcriptomics](https://doi.org/10.1093/bib/bbag029) | Spatial domain identification | H&E + ST | ST (General) | - |
 | 2026-01-06 Nature Computational Science | [Unlocking single-cell level and continuous whole-slide insights in spatial transcriptomics with PanoSpace](https://doi.org/10.1038/s43588-025-00938-y) | ST reconstruction / Imputation | H&E + ST + scRNA | ST (General) | - |
-| 2026-01-05 Nature Computational Science | [Decoding cell state transitions driven by dynamic cell-cell communication in spatial transcriptomics](https://doi.org/10.1038/s43588-025-00934-2) | Cell-cell communication dynamics | ST | ST (General) | - |
 | 2026-01-06 Briefings in Bioinformatics | [PathCLAST: pathway-augmented contrastive learning with attention for interpretable spatial transcriptomics](https://doi.org/10.1093/bib/bbag029) | Spatial domain identification | H&E + ST | ST (General) | [Repo](https://github.com/sslim-aidrug/PathCLAST) |
+| 2026-01-05 Nature Computational Science | [Decoding cell state transitions driven by dynamic cell-cell communication in spatial transcriptomics](https://doi.org/10.1038/s43588-025-00934-2) | Cell-cell communication dynamics | ST | ST (General) | - |
 | 2026-01-01 Bioinformatics | [SpatialRNA: a Python package for easy application of Graph Neural Network models on single-molecule spatial transcriptomics dataset](https://doi.org/10.1093/bioinformatics/btaf659) | Spatial domain detection | iST | iST (General) | [Repo](https://github.com/ruqianl/spatialrna) |
 | 2026-01-01 Bioinformatics | [STAHD: a scalable and accurate method to detect spatial domains in high-resolution spatial transcriptomics data](https://doi.org/10.1093/bioinformatics/btaf619) | Spatial domain detection | ST | ST (High-res) | [Repo](https://github.com/Little-Eel/STAHD) |
 | 2026-01-01 Bioinformatics | [Spider: a flexible and unified framework for simulating spatial transcriptomics data](https://doi.org/10.1093/bioinformatics/btaf562) | ST simulation | ST | ST (General) | [Repo](https://github.com/YANG-ERA/Spider) |

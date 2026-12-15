@@ -1,11 +1,17 @@
 # Spatial Omics Prediction Papers
 
-Last update: 2026-08-19.
+Last update: 2026-12-14.
 
 ## Journal & Preprint Papers
 
 | Published | Title | Assignment | Modalities | Platform | Code |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 arXiv | [Morphology-Guided Conditional Autoregressive Negative Binomial Models for Predicting Spatial Gene Expression from Histology](https://arxiv.org/abs/2612.16184v1) | Gene expression + uncertainty calibration | H&E + ST | Seq(Visium) | - |
+| 2026-12-10 bioRxiv | [HERO-ST: structure-conditioned spatial propagation for histology-based prediction of spatial gene expression](https://doi.org/10.64898/2026.12.08.772224) | Gene expression | H&E | ST (General) | - |
+| 2026-12-02 Bioinformatics | [TRACE: Topology-Aware Reconstruction through Hierarchical Composition and Expression-Scale Decoupling for Spatial Gene Expression Prediction](https://doi.org/10.1093/bioinformatics/btag907) | Gene expression | H&E | ST (General) | [Repo](https://github.com/ShineHealing/TRACE) |
+| 2026-12-02 Cell Systems | [Single-cell morpho-molecular foundation modeling from histopathology with PAST](https://doi.org/10.1016/j.cels.2026.101786) | Gene expression (single-cell resolution) + virtual IHC | H&E + ST | ST (General) | - |
+| 2026-12-02 Nature Genetics | [Mapping whole-tissue spatial multi-omics at single-cell resolution with STEP](https://doi.org/10.1038/s41588-026-02846-x) | Spatial multi-omics mapping (single-cell resolution) | H&E + ST + scRNA-seq + IMC | Both | - |
+| 2026-12-01 IEEE Transactions on Medical Imaging | [RankByGene: Gene-Guided Histopathology Representation Learning Through Cross-Modal Ranking Consistency](https://doi.org/10.1109/tmi.2026.3725898) | Cross-modal alignment + gene expression prediction | H&E + ST | ST (General) | [Repo](https://github.com/winston52/RankByGene) |
 | 2026-08-17 arXiv | [CytoFormer: A Molecularly Supervised Cell Foundation Model for Histopathology Cell Classification](https://arxiv.org/abs/2608.16718v1) | Cell type classification (23 types, 16 organs) | H&E + ST | Img(Xenium) | - |
 | 2026-08-17 arXiv | [Concept-based explanation of gene expression prediction from H&E images](https://arxiv.org/abs/2608.16669v1) | Gene expression + morphological concept attribution | H&E | Seq (HEST-1k) | - |
 | 2026-08-14 arXiv | [Program-space Diffusion for Morphology-to-Transcriptomics Prediction](https://arxiv.org/abs/2608.14330v1) | Gene expression (transcriptional programs, cNMF) | H&E | ST (General) | - |
