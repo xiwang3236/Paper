@@ -68,6 +68,9 @@ Last update: 2026-12-14.
 
 | Published | Title | Assignment | Modalities | Platform | Code |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-10 NeurIPS Workshop | [Predicting Single-Cell Spatial Gene Expression from H&E using Pathology Foundation Models](https://arxiv.org/abs/2611.13649) | Single-cell gene expression (foundation-model adaptation) | H&E | Img(Xenium 5K) | - |
+| 2026-09-29 NeurIPS | [CELLO: Towards Scalable Context-Aware Single-Cell Spatial Transcriptomics Prediction from Histology Images](https://arxiv.org/abs/2609.36429) | Single-cell gene expression | H&E | Img(Xenium) | - |
+| 2026-09-27 NeurIPS | [Preserving DEG Rankings for Gene Discovery in Histology-Based Spatial Gene Expression Prediction](https://arxiv.org/abs/2609.33928) | Gene expression (DEG-ranking preserving) + IDER benchmark | H&E + ST | ST (General) | - |
 | 2025-09-18 NeurIPS | [Learning Relative Gene Expression Trends from Pathology Images in Spatial Transcriptomics](https://openreview.net/forum?id=X3zarVyJ5B) | Robust expression ranking under noise | H&E + ST | Both | [Repo](https://github.com/naivete5656/STRank) |
 | 2025-06-17 CVPR | [STINR: Deciphering Spatial Transcriptomics via Implicit Neural Representation](https://openaccess.thecvf.com/content/CVPR2025/papers/Luo_STINR_Deciphering_Spatial_Transcriptomics_via_Implicit_Neural_Representation_CVPR_2025_paper.pdf) | Imputation, Denoising, Deconvolution | ST | ST (General) | [Repo](https://github.com/YisiLuo/STINR) |
 | 2025-06-17 CVPR | [ASIGN: An Anatomy-aware Spatial Imputation Graph Network for 3D Spatial Transcriptomics](https://openaccess.thecvf.com/content/CVPR2025/papers/Zhu_ASIGN_An_Anatomy-aware_Spatial_Imputation_Graphic_Network_for_3D_Spatial_CVPR_2025_paper.pdf) | 3D Imputation | H&E + ST | ST (3D) | [Repo](https://github.com/hrlblab/ASIGN) |

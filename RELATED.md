@@ -54,6 +54,8 @@ Auto-generated from `README.md`. Last update: 2026-12-14.
 
 | Published | Title | Assignment | Modalities | Platform | Code |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-16 NeurIPS | [HoloGene: Learning to Lift Sliced Spatial Transcriptomics to Holistic 3D Gene Fields](https://arxiv.org/abs/2611.20368) | 3D gene expression field reconstruction from serial sections | ST | ST (3D) | [Repo](https://github.com/Szym29/HoloGene) |
+| 2026-10-20 NeurIPS Workshop | [Spatially Informed and Direction Sensitive Representation Learning for Spatial Transcriptomics](https://arxiv.org/abs/2610.28579) | Cell representation learning (direction-aware microenvironment) | ST | ST (General) | - |
 | 2025-09-18 NeurIPS | [SAINT: Sequence-Aware Integration for Spatial Transcriptomics Multi-View Clustering](https://openreview.net/forum?id=EBHZNmygTT) | Spatial clustering with gene sequence priors | ST + DNA | Both | - |
 | 2025-09-18 NeurIPS | [Modeling Microenvironment Trajectories on Spatial Transcriptomics with NicheFlow](https://neurips.cc/virtual/2025/poster/119831) | Spatiotemporal tissue dynamics | ST (time-series) | Modeling | - |
 | 2025-09-18 NeurIPS | [scGeneScope: A Treatment-Matched Single Cell Imaging and Transcriptomics Dataset and Benchmark](https://neurips.cc/virtual/2025/poster/121808) | Drug response modeling | Cell painting + scRNA-seq | Dataset | - |
