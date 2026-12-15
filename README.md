@@ -1,6 +1,28 @@
-# Spatial Omics Prediction Papers
+# AI-Scholar: Computational Pathology × Spatial Transcriptomics
+
+A curated list of **computational methods that connect H&E, pathology and tissue imaging with spatial transcriptomics**: predicting gene expression, cell types and proteins from histology, aligning images with spatial omics, and foundation models trained on both.
 
 Last update: 2026-12-14.
+
+| List | Papers |
+| --- | --- |
+| Prediction methods (this page) | 78 (57 journal & preprint, 21 conference) |
+| With public code | 28 |
+| [Related methods](RELATED.md): segmentation, integration, deconvolution, 3D reconstruction, datasets | 59 |
+
+Latest weekly digest: [2026-12-14](reports/WEEKLY_2026-12-14.md) · [All digests](reports/)
+
+## Scope
+
+- **Included here:** methods whose input is histology or tissue imaging and whose output is molecular, or that model imaging and spatial transcriptomics jointly.
+- **Listed in [RELATED.md](RELATED.md):** computational spatial omics and pathology tools without the image-to-omics link.
+- **Excluded:** biology or clinical studies that use spatial transcriptomics only as a measurement tool, and reviews.
+
+**Sources:** 23 high-impact journals (including Nature, Science, Cell, Nature Methods, Nature Biotechnology, Nature Genetics, Nature Medicine, Cancer Cell, Genome Biology, Nature Communications, Bioinformatics, Medical Image Analysis and IEEE TMI), bioRxiv, arXiv, and conferences (NeurIPS, ICML, ICLR, MICCAI, CVPR, ECCV, AAAI, ISBI).
+
+**How the list is kept up to date:** every Monday a search script collects new papers, an AI agent screens each abstract against a written [rubric](curation/RUBRIC.md), and a person reviews every row before it is added.
+
+**Columns:** *Published* is the date and venue. *Assignment* is what the method predicts or does. *Modalities* is the input data. *Platform* is the spatial technology the method was trained or tested on. *Code* links to the repository when one is public.
 
 ## Journal & Preprint Papers
 
@@ -89,8 +111,5 @@ Last update: 2026-12-14.
 | 2024-01-01 ISBI | [Forecasting Embryonic Development: A Spatial Transcriptomics Approach](https://ieeexplore.ieee.org) | Spatiotemporal Forecasting | ST + Morphology | ST (General) | - |
 | 2023-09-25 NeurIPS | [Spatially Resolved Gene Expression Prediction from H&E Histology Images via Bi-modal Contrastive Learning](https://arxiv.org/abs/2306.01859) | Gene expression prediction | H&E + ST | Both | - |
 | 2023-01-03 IEEE/CVF WACV | [Exemplar guided deep neural network for spatial transcriptomics analysis of gene expression prediction](https://openaccess.thecvf.com/content/WACV2023/papers/Yang_Exemplar_Guided_Deep_Neural_Network_for_Spatial_Transcriptomics_Analysis_of_WACV_2023_paper.pdf) | Gene expression | H&E | Spatial Transcriptomics | [Repo](https://github.com/Yan98/EGN) |
-| ------------ ---------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------- | -------------------------- | ---------- | - |
-
-> Update the table via `python scripts/generate_readme.py`.
 
 See also: [Related Papers](RELATED.md) for datasets, integration methods, representation learning, and other non-prediction papers.
